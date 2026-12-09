@@ -27,3 +27,11 @@ En esta etapa se incorporó **Jenkins** ('jenkins/jenkins:latest') como gestor d
 A continuación se adjunta la salida de consola del build '#1' del job 'Proyecto-Laboratorio-Dental-CI' con estado exitoso ('Finished: SUCCESS'):
 
 ![Evidencia Jenkins Build Success](Finished%20SUCCESS.png)
+
+## Entrega 3 — Integración Continua y Contenedores
+- **Proyecto:** `laboratorio-dental` (Angular / Ionic / Capacitor)
+- **Entorno Docker:** Red interna `red-integracion` con contenedores 'contenedor-proyecto' ('/app') y 'jenkins-ci' ('8080', '50000').
+- **Evidencias de esta fase:**
+  - '01-jenkins-build-archivos-reales.png': Validación de archivos reales del proyecto y ejecución en Jenkins.
+  - '02-red-docker-y-conexion-jenkins.png': Contenedores en 'red-integracion' y comprobación de red con 'getent hosts contenedor-proyecto'.
+  - '03-contenedor-archivos-reales.png': Archivos reales del proyecto montados en '/app'.
