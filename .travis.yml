@@ -1,0 +1,9 @@
+language: minimal
+
+script:
+  - echo "Iniciando validacion CI en Travis CI - Laboratorio Dental"
+  - test -f package.json
+  - test -f angular.json
+  - test -f ionic.config.json
+  - test -f capacitor.config.ts
+  - echo "Archivos de configuracion verificados correctamente."
